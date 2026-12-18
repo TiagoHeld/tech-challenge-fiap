@@ -11,9 +11,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/a")
 public class AuthenticationController {
 
-    @PostMapping("/signup")
-    public ResponseEntity<Object> registerUser(@RequestBody UserRecordDto userRecordDto) {
-
-    }
+//    @PostMapping("/signup")
+//    public ResponseEntity<Object> registerUser(@RequestBody UserRecordDto userRecordDto) {
+//
+//    }
 
 }
